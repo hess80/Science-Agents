@@ -1,0 +1,17 @@
+name: Validate definitions
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate agent and skill definitions
+        run: python3 scripts/validate.py
+      - name: Test validator
+        run: python3 -m unittest discover -s scripts
