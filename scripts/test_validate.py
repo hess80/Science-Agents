@@ -38,6 +38,16 @@ class ValidateTests(unittest.TestCase):
         self.assertTrue(any("name must be 'example'" in error for error in errors))
         self.assertTrue(any("single-line" in error for error in errors))
 
+    def test_agent_contract_sections_are_required(self):
+        agent = self.root / "agents" / "scientific-architect-lead.agent.md"
+        agent.write_text(
+            agent.read_text().replace("## Skills", "## Skill").replace("## System prompt", "## Prompt"),
+            encoding="utf-8",
+        )
+        errors = validate(self.root)
+        self.assertTrue(any("## Skills" in error for error in errors))
+        self.assertTrue(any("## System prompt" in error for error in errors))
+
     def test_skill_in_wrong_location_fails(self):
         skill = self.root / "skills" / "unknown" / "example" / "SKILL.md"
         skill.parent.mkdir(parents=True)

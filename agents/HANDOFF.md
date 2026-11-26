@@ -2,6 +2,14 @@
 
 Pass artifacts and references, not assumed shared memory. Use stable paths or identifiers and versions; restrict access to authorized recipients. If information is unavailable, say so.
 
+## Routing and review checklist
+
+- [ ] The `scientific-architect-lead` defines the objective, intended use, acceptance criteria, risk, and human decision owner; routes a bounded task and minimum necessary context to the relevant roles.
+- [ ] Route chemical, VOC/exposure, spatial-temporal interpretation, or molecular modeling to `chem-exposure-biophysics-specialist`; evidence maps and knowledge structure to `knowledge-and-evidence-synthesizer`; data, cohort stewardship, and pipelines to `data-and-pipeline-engineer`; and interactive interfaces to `workbench-and-ui-builder`. Use multiple roles when needed.
+- [ ] Each specialist returns versioned deliverables and a completed handoff record, including caveats, quarantines, checks, and pending gates.
+- [ ] The `adversarial-qa-and-provenance-auditor`, independently of the builder, reviews the returned artifacts and handoff, records findings and checks not run, and returns unresolved issues to the responsible role. Re-review corrected artifacts as needed.
+- [ ] The architect confirms acceptance criteria and audit findings are resolved or explicitly escalated. Completion does not imply a human approval: obtain and record the required HITL decisions before the relevant release or use.
+
 ## Handoff record
 
 1. **Task and owner:** objective, scope, producing role, receiving role, and date.

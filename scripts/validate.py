@@ -17,7 +17,15 @@ AGENTS = (
     "adversarial-qa-and-provenance-auditor",
 )
 SKILL_SECTIONS = ("Purpose", "Inputs", "Procedure", "Outputs", "Review")
-AGENT_SECTIONS = ("Purpose", "Inputs", "Workflow", "Outputs", "Review and handoff")
+AGENT_SECTIONS = (
+    "Role",
+    "Primary trigger scenarios",
+    "Skills",
+    "Inputs",
+    "Outputs",
+    "Boundaries",
+    "System prompt",
+)
 NAME_PATTERN = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 
 
