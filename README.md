@@ -8,6 +8,7 @@ Reusable scientific and engineering practices for Joseph Hess, PhD's work across
 - [`agents/`](agents/) contains six role definitions. They coordinate through the artifact contract in [`agents/HANDOFF.md`](agents/HANDOFF.md); a human remains responsible for consequential decisions.
 - [`skills/`](skills/INDEX.md) holds local reusable procedures; its index starts empty and the template is not an implemented skill. Agents describe roles and explicitly bind to selected skills in the separate [Skills-Repo](https://github.com/hess80/Skills-Repo); skills describe repeatable methods.
 - [`GLOSSARY.md`](GLOSSARY.md) standardizes terminology; [`SCOPE.md`](SCOPE.md) distinguishes v1 from later work.
+- [`docs/setup-and-harnesses.md`](docs/setup-and-harnesses.md) explains project conventions, portable skills, and role-based workflows.
 - [`scripts/validate.py`](scripts/validate.py) checks the structure of agent and skill definitions. A pull-request workflow runs the same check.
 
 ## Quick start
